@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronny Stößer — QA &amp; Test Manager · Portfolio</title>
+<meta name="description" content="Portfolio of Ronny Stößer: QA & Test Manager with 17 years in software quality, building harnesses that make AI agents testable. QA Agent Blueprint, Antigravity Project Starter and more.">
+<meta property="og:title" content="Ronny Stößer — QA & Test Manager · Portfolio">
+<meta property="og:description" content="17 years in software quality. These days I build the harnesses that hold coding agents to the same standard.">
+<meta property="og:url" content="https://sn4kygit.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%239c4a21'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23fbfaf7' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <nav class="top mono">
+    <span class="brand">Ronny Stößer / Portfolio</span>
+    <span class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#principles">Principles</a>
+      <a href="#contact">Contact</a>
+    </span>
+  </nav>
+
+  <header class="hero">
+    <h1>Ronny Stößer</h1>
+    <p class="role">QA &amp; Test Manager <span class="dot">·</span> Team Captain <span class="dot">·</span> Bremen, Germany</p>
+    <p class="intro">
+      I've spent 17 years making software releases trustworthy — leading QA teams of up to 16
+      for retail and e-commerce clients like ALDI, OBI and Heinemann. These days I build the
+      harnesses that hold coding agents to the same standard: evidence instead of claims,
+      gates instead of good intentions.
+    </p>
+    <p class="hero-links mono">
+      <a href="https://github.com/Sn4kyGit">github.com/Sn4kyGit</a><i>/</i><a href="https://www.linkedin.com/in/rstoesser">linkedin.com/in/rstoesser</a><i>/</i><a href="mailto:ronnystosser@gmail.com">ronnystosser@gmail.com</a>
+    </p>
+  </header>
+
+  <!-- ============ 01 FEATURED ============ -->
+  <section id="work">
+    <h2><span class="idx">01</span>Featured work</h2>
+
+    <article class="card featured">
+      <div class="card-head">
+        <h3>QA Agent Blueprint</h3>
+        <span class="meta mono">Shell · Playwright · MCP · Apache-2.0</span>
+      </div>
+      <p class="tags mono">QA harness · AI agents · JIRA · Claude Code · opencode</p>
+      <p>
+        A QA harness for coding agents. Hand it a JIRA ticket; it routes to the right project,
+        tests exploratory and regression, and comes back with screenshots, logs and a verdict —
+        then writes what it learned into plain Markdown the whole team can diff. Evidence isn't
+        suggested, it's enforced: a Stop hook blocks the session until the artifacts exist.
+      </p>
+      <ul class="points">
+        <li>35 skills, 12 subagents, 4 hooks, 2 MCP servers — all reviewable Markdown, no black box.</li>
+        <li>An adversarial verdict court (prosecutor, defender, judge) catches what the model gets wrong.</li>
+        <li>Model-agnostic by design: runs on Claude Code or opencode, pins no model.</li>
+        <li>Token-disciplined: ~7k always-loaded context, on-demand skills, browser transcripts stay in subagents.</li>
+      </ul>
+      <p class="links mono">
+        <a href="https://github.com/Sn4kyGit/qa-agent-blueprint">Repository →</a>
+        <a href="https://sn4kygit.github.io/qa-agent-blueprint/overview.html">Architecture overview →</a>
+      </p>
+    </article>
+
+    <article class="card featured">
+      <div class="card-head">
+        <h3>Antigravity Project Starter</h3>
+        <span class="meta mono">JavaScript · MCP · 28 ★ · 4 forks</span>
+      </div>
+      <p class="tags mono">AI agents · spec-driven development · token efficiency</p>
+      <p>
+        A starter engine for AI-assisted development: AST-indexed codebase retrieval instead of
+        blind file reading (up to 99&nbsp;% fewer tokens), NotebookLM deep research before the first
+        line of code, and a five-gate OpenSpec workflow that makes agents plan before they patch.
+        Installs into any project with one <code>npx</code> command.
+      </p>
+      <p class="links mono">
+        <a href="https://github.com/Sn4kyGit/antigravity-project-starter">Repository →</a>
+      </p>
+    </article>
+  </section>
+
+  <!-- ============ 02 LIVE & SMALLER ============ -->
+  <section>
+    <h2><span class="idx">02</span>Live &amp; smaller</h2>
+    <div class="grid">
+
+      <article class="card">
+        <h3>Maths playground</h3>
+        <p class="tags mono">React · TypeScript · Vite</p>
+        <p>A small learning app I built for my kid to practise maths. Kitchen-table project, deployed on Vercel.</p>
+        <p class="links mono">
+          <a href="https://learning-maths.vercel.app">Live demo →</a>
+          <a href="https://github.com/Sn4kyGit/learning_maths">Code →</a>
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>masterblog-api</h3>
+        <p class="tags mono">Python · REST · full-stack</p>
+        <p>Blog platform from the Masterschool full-stack track: Python backend API plus a separate frontend.</p>
+        <p class="links mono">
+          <a href="https://github.com/Sn4kyGit/masterblog-api">Code →</a>
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>MoviWebApp</h3>
+        <p class="tags mono">Python · SQL · HTML</p>
+        <p>Server-rendered movie library: app logic, templates and a persistent data layer. Full-stack coursework, end to end.</p>
+        <p class="links mono">
+          <a href="https://github.com/Sn4kyGit/MoviWebApp">Code →</a>
+        </p>
+      </article>
+
+    </div>
+    <p class="more mono">More experiments on GitHub: <a href="https://github.com/Sn4kyGit?tab=repositories">learning_ai, book-alchemy, Snowman-Meltdown, …</a></p>
+  </section>
+
+  <!-- ============ 03 PRINCIPLES ============ -->
+  <section id="principles">
+    <h2><span class="idx">03</span>How I work</h2>
+    <div class="grid principles">
+      <div>
+        <h3>Evidence over claims</h3>
+        <p>A verdict without artifacts is an opinion. Screenshots, logs and summaries first — in agent runs and in human QA alike.</p>
+      </div>
+      <div>
+        <h3>Enforce, don't suggest</h3>
+        <p>Rules that live only in a wiki get forgotten. Hooks, gates and checklists make the right thing the default.</p>
+      </div>
+      <div>
+        <h3>Humans decide</h3>
+        <p>Agents comment, people merge. Automation proposes; ownership stays with the team.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact">
+    <p class="mono">
+      Ronny Stößer · Bremen · <a href="mailto:ronnystosser@gmail.com">ronnystosser@gmail.com</a> · <a href="https://github.com/Sn4kyGit">GitHub</a> · <a href="https://www.linkedin.com/in/rstoesser">LinkedIn</a>
+    </p>
+    <p class="note mono">This page is plain HTML and CSS. No framework, no tracking, no cookie banner.</p>
+  </footer>
+
+</div>
+</body>
+</html>
