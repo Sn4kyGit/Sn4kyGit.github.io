@@ -139,6 +139,28 @@ h1 {
 
 .hero-links i { font-style: normal; color: var(--accent); margin: 0 10px; }
 
+/* ---------- currently banner ---------- */
+
+.current {
+  margin-top: 30px;
+  border-left: 3px solid var(--accent);
+  background: rgba(156, 74, 33, .05);
+  border-radius: 0 5px 5px 0;
+  padding: 14px 18px;
+}
+
+.current p { margin: 0; font-size: 14.5px; }
+
+.current .label {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
 /* ---------- sections ---------- */
 
 section { margin-top: 46px; }
