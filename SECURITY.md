@@ -1,6 +1,7 @@
 # Security Policy
 
 This repository hosts a **static portfolio website** — plain HTML and CSS.
+All commits on `main` are signed with an SSH signing key.
 
 - No JavaScript
 - No server-side code
